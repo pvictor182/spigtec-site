@@ -317,3 +317,11 @@ a, button { touch-action: manipulation; }
 .pe nav a { text-decoration: none; width: 44px; height: 44px; justify-content: center; border: 1px solid rgba(255, 255, 255, .18); border-radius: 50%; color: #e4eaef; transition: background-color 180ms ease, border-color 180ms ease, transform 160ms var(--ease-out); }
 .pe nav a:active { transform: scale(0.95); }
 @media (hover: hover) and (pointer: fine) { .pe nav a:hover { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .4); } }
+
+/* v13: crédito de desenvolvimento ao lado da linha de direitos */
+.pe-fim { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; padding-top: 20px; border-top: 1px solid var(--grafite-3); }
+.pe .pe-fim p { width: auto; padding-top: 0; border-top: 0; }
+.pe-dev { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #8f9ba6; font-size: 13px; opacity: .85; transition: opacity 180ms ease; }
+.pe .pe-dev img { height: 24px; width: auto; }
+@media (hover: hover) and (pointer: fine) { .pe-dev:hover { opacity: 1; } }
+@media (min-width: 601px) and (max-width: 1720px) { .pe { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); } }
