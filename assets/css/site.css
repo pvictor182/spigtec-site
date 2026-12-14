@@ -311,3 +311,9 @@ a, button { touch-action: manipulation; }
   .abre-acoes { margin-top: 18px; } .abre-acoes .btn { min-height: 46px; }
   .fatos { margin-top: 18px; } .fatos div { padding-top: 14px; }
 }
+
+/* v12: redes sociais do rodapé como ícones */
+.pe nav { gap: 10px; }
+.pe nav a { text-decoration: none; width: 44px; height: 44px; justify-content: center; border: 1px solid rgba(255, 255, 255, .18); border-radius: 50%; color: #e4eaef; transition: background-color 180ms ease, border-color 180ms ease, transform 160ms var(--ease-out); }
+.pe nav a:active { transform: scale(0.95); }
+@media (hover: hover) and (pointer: fine) { .pe nav a:hover { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .4); } }
